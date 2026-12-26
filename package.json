@@ -1,0 +1,16 @@
+{
+  "name": "compute-wager-oracle-kit",
+  "version": "0.1.0",
+  "description": "Zero-dependency Node.js 22 CLI for compute-wager v2 SLA bonds, audit bounties & wagers",
+  "type": "module",
+  "bin": {
+    "compute-wager-oracle": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
